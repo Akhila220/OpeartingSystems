@@ -90,3 +90,91 @@ OS Examination 01 — Fundamentals and Batch Systems
 
   [ Nice work — you got 13 out of 15 correct.]//
 
+2nd quize
+OS Examination 02 — Batch Systems and Fundamentals
+
+1. A university submits 200 examination-processing jobs. Each job independently reads marks, calculates grades and writes results. The system starts executing jobs after collecting them. Which property most directly makes this a batch-processing workload?
+   A. Jobs are grouped for automatic processing
+   B. Every job uses the same programming language
+   C. Every job requires exactly equal CPU time
+   D. Every job runs on a different computer
+
+2. A batch system has three jobs submitted in this order: A requires 10 seconds, B requires 20 seconds and C requires 15 seconds. Assume sequential execution, no overhead and no failures. At what time will all three jobs have completed?
+   A. 40 seconds
+   B. 35 seconds
+   C. 45 seconds
+   D. 50 seconds
+
+3. A company runs an automated payroll pipeline. It collects employee records, calculates salaries and generates bank-transfer files. Which situations can cause a batch job to fail even though it was submitted correctly?
+   A. Insufficient disk space
+   B. A software defect in the processing program
+   C. Corrupted input records
+   D. The presence of an operating system
+
+4. A company wants to process customer orders. Some orders depend on the output of earlier jobs. Job X generates customer details, Job Y calculates shipping using those details, and Job Z generates the final invoice using shipping cost. What is the most important scheduling consideration?
+   A. Respect job dependencies
+   B. Execute jobs in arbitrary order
+   C. Always execute the longest job first
+   D. Execute only the final invoice job
+
+5. A student writes a C program. A compiler translates it into machine code, and the operating system loads and executes the resulting program. Which component is primarily responsible for translating the source code?
+   A. File system
+   B. Compiler
+   C. Operating system kernel
+   D. CPU scheduler
+
+6. A modern general-purpose operating system can support batch-processing workloads without itself being classified as a traditional batch operating system.
+   True
+   False
+
+7. A bank processes 10,000 transactions overnight. The processing takes four hours, but the bank only requires the completed report before the next business day. There is no strict response deadline for each transaction. Which conclusion is most appropriate?
+   A. The workload must be interactive
+   B. The workload is necessarily hard real-time
+   C. The workload can be handled as batch processing
+   D. The workload must use a distributed OS
+
+8. A developer is building a reliable batch-processing application for daily sales analytics. Which features would improve its production reliability?
+   A. Recording the input file and execution identifier
+   B. Deleting all logs immediately after execution
+   C. Preventing duplicate processing during retries
+   D. Validating output totals against expected constraints
+
+9. A traditional batch system processes jobs with a total CPU execution time of 120 minutes. Assume no overlap. The CPU remains idle for another 30 minutes while waiting for input/output operations. What is the elapsed time from the start of processing until completion?
+   A. 90 minutes
+   B. 150 minutes
+   C. 120 minutes
+   D. 180 minutes
+
+10. In a batch workload, collecting jobs into one batch guarantees that the CPU will never remain idle during execution.
+   True
+   False
+
+11. A computer has an operating system, a disk defragmentation utility, a spreadsheet and a web browser. Which option correctly classifies the spreadsheet and disk defragmentation utility by their primary purpose?
+   A. Both are system programs
+   B. Spreadsheet is system software; defragmentation utility is application software
+   C. Spreadsheet is application software; defragmentation utility is system software
+   D. Both are application programs
+
+12. A batch-processing system receives 4 independent jobs. Their execution times are 6, 9, 3 and 12 minutes. The system processes them in the submitted order. What is the completion time of the third job?
+   A. 30 minutes
+   B. 18 minutes
+   C. 15 minutes
+   D. 3 minutes
+
+13. A batch-processing system is used to generate monthly bank statements. Which statements correctly describe potential limitations of this approach compared with an interactive system?
+   A. A customer may not see an updated statement immediately after a transaction.
+   B. Errors may not be noticed until the batch is processed or its results are reviewed.
+   C. The processing may have a longer turnaround time for individual requests.
+   D. Batch systems cannot generate financial reports.
+
+14. An interviewer asks why traditional batch processing was historically useful for large organizations. Which answer best captures its original motivation?
+   A. It ensured every submitted program was free of errors
+   B. It eliminated the need for all hardware resources
+   C. It reduced repeated manual setup and enabled efficient processing of collected jobs
+   D. It guaranteed instant responses to every user request
+
+15. A batch workload has 5 independent jobs, each requiring 10 minutes of CPU time. The system uses two processors, each capable of executing one job at a time. Assume ideal scheduling, no overhead and that jobs can run concurrently. What is the minimum total completion time?
+   A. 30 minutes
+   B. 40 minutes
+   C. 50 minutes
+   D. 25 minutes

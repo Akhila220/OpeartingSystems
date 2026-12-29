@@ -1,0 +1,87 @@
+OS Examination 03 — Multiprogramming
+
+1. A single-core system has three processes in memory. P1 requests disk I/O and becomes blocked. P2 and P3 are ready. What should the OS scheduler do to avoid leaving the CPU idle?
+   A. Select a ready process such as P2 or P3
+   B. Restart P1 from its beginning
+   C. Keep executing P1 until its I/O finishes
+   D. Wait until all three processes become blocked
+
+2. A process spends 8 ms executing on the CPU, then waits 12 ms for disk I/O. Another ready process uses the CPU throughout that 12 ms. Ignoring context-switch overhead, how much CPU idle time is caused by the first process's I/O wait?
+   A. 20 ms
+   B. 8 ms
+   C. 12 ms
+   D. 0 ms
+
+3. In multiprogramming on a single CPU core, two CPU-bound processes can execute instructions at exactly the same instant on that core.
+   True
+   False
+
+4. A process requests a blocking disk read while another process is ready. Which statements can correctly describe what happens in a multiprogramming system? Select every correct answer.
+   A. The requesting process can return to the Ready state after I/O completion
+   B. The requesting process becomes Terminated when the disk operation starts
+   C. The requesting process can enter the Waiting state
+   D. The disk operation can continue while another process uses the CPU
+
+5. A process is currently Running. Its time quantum expires, but it still has more CPU work and has not requested I/O. Which state transition normally occurs in a preemptive time-sharing scheduler?
+   A. Running to Waiting
+   B. Running to Terminated
+   C. Running to Ready
+   D. Running to New
+
+6. A CPU switches from process P1 to P2. The OS saves P1's execution context and restores P2's context. What is this operation called?
+   A. Context switching
+   B. Process creation
+   C. Disk scheduling
+   D. Memory compaction
+
+7. Multiprogramming requires multiple CPU cores because multiple programs must execute simultaneously.
+   True
+   False
+
+8. A system has one CPU core. P1 is blocked for I/O, P2 is ready, and P3 is ready. The short-term CPU scheduler selects P2. Which process state transition occurs when P2 receives the CPU?
+   A. Waiting to Running
+   B. Running to Ready
+   C. Ready to Running
+   D. New to Terminated
+
+9. Which factors can limit the performance benefits of increasing the degree of multiprogramming in a system with finite memory?
+   A. Every additional process necessarily increases CPU utilisation
+   B. Increased contention for shared resources
+   C. Additional scheduling and context-switch overhead
+   D. Insufficient physical memory for the active working sets
+
+10. A single-core computer runs two CPU-bound processes, P1 and P2, with no I/O waits. The OS uses time slicing. What best describes their execution?
+   A. They can make concurrent progress through interleaving
+   B. They must both remain blocked until the quantum expires
+   C. They execute in parallel on the same core
+   D. They must finish in the exact order they were submitted
+
+11. A system admits 6 processes into main memory. Four are Ready, one is Running and one is Waiting for I/O. What is the degree of multiprogramming at this moment?
+   A. 1
+   B. 5
+   C. 6
+   D. 4
+
+12. Three independent processes each need 10 ms of CPU time. On a single-core system, they execute one after another with no I/O and no context-switch overhead. What is the total CPU execution time?
+   A. 20 ms
+   B. 30 ms
+   C. 40 ms
+   D. 10 ms
+
+13. Which statements correctly distinguish concurrency from parallelism?
+   A. Parallelism can occur only when every task belongs to a different application
+   B. Concurrency allows tasks to make progress over overlapping periods
+   C. Parallelism involves simultaneous execution on separate processing resources
+   D. Concurrency always requires at least two CPU cores
+
+14. A system has two CPU cores. Two independent CPU-bound processes are ready, and the OS schedules one on each core. Which capability is being demonstrated?
+   A. Parallel execution using multiprocessing
+   B. Blocking I/O on a single processor
+   C. Sequential batch execution on one processor
+   D. Context switching without concurrent execution
+
+15. A single-core multiprogramming system has three processes. P1 is blocked for I/O, P2 is running and P3 is ready. The disk completes P1's I/O while P2 is still executing. What is P1's normal next state?
+   A. New
+   B. Terminated
+   C. Ready
+   D. Running
