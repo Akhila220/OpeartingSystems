@@ -1,0 +1,92 @@
+OS Examination 01 — Fundamentals and Batch Systems
+
+1. A computer is switched on. Before a user can open a browser or text editor, the system needs software to manage hardware resources, provide execution services and coordinate applications. Which software is primarily responsible for these activities?
+   A. Text editor
+   B. Compiler
+   C. Application software
+   D. Operating system
+
+2. A student installs a Python interpreter and then executes a Python program. Which statement most accurately distinguishes the roles of the operating system and the interpreter?
+   A. Both are operating systems because both execute instructions.
+   B. The interpreter manages all hardware, while the OS translates Python.
+   C. The OS manages resources, while the interpreter provides Python execution services.
+   D. The interpreter replaces the OS while Python runs.
+
+3. A computer contains an operating system, a compiler, a file compression utility and a video editing application. Select every accurate classification.
+   A. A video editor is application software.
+   B. Every program that accesses a file is an operating system component.
+   C. The operating system is system software.
+   D. A compiler is generally system software or a development system program.
+
+4. A payroll department collects employee attendance and salary records throughout a month. At the end of the month, it submits all records together. The computer automatically processes them and generates payslips without an employee interacting with each record during execution. Which operating-system approach is most closely represented?
+   A. Time-sharing operating system
+   B. Batch operating system
+   C. Distributed operating system
+   D. Real-time operating system
+
+5. A company submits 100 independent jobs to a traditional sequential batch-processing setup. Assume there is no overlap between job executions. Job 1 takes 8 minutes, Job 2 takes 12 minutes and Job 3 takes 5 minutes. What is the earliest time at which Job 3 can start if the jobs execute in the submitted order?
+   A. 25 minutes
+   B. 5 minutes
+   C. 20 minutes
+   D. 8 minutes
+
+6. An organization wants to process thousands of transactions in batches overnight. A manager argues that because the transactions are processed automatically, the system must be a real-time operating system. Which is the best technical response?
+   A. Automatic execution alone does not establish real-time behavior.
+   B. Batch processing always requires a human to execute each job.
+   C. All batch systems are real-time systems.
+   D. Real-time systems cannot process multiple jobs.
+
+7. A system program and an application program can both run on top of an operating system, even though they serve different primary purposes.
+   True
+   False
+
+8. A university submits a large collection of independent student-result jobs. During execution, one job encounters an error. Which statement best describes a possible concern in batch processing?
+   A. An error may delay or affect subsequent processing depending on the system's error-handling design.
+   B. Every remaining job must automatically execute correctly.
+   C. All previously submitted jobs are necessarily deleted.
+   D. The operating system must immediately become a time-sharing system.
+
+9. Which characteristics are consistent with traditional batch processing? Select every correct statement.
+   A. Jobs can be executed automatically without continuous user interaction.
+   B. Jobs can be collected before execution.
+   C. Results may only become available after the batch finishes or reaches an output stage.
+   D. Users must interact with the system after every instruction.
+
+10. A data-processing company runs a script every night to aggregate daily sales records and generate a report. The script is started by a scheduler on a modern Linux machine. Which statement is most accurate?
+   A. The use of a scheduled job proves Linux is a traditional batch OS.
+   B. Linux cannot execute batch jobs because it is interactive.
+   C. The workload is batch processing, but the OS need not be a traditional batch OS.
+   D. Every scheduled job is a real-time task.
+
+11. In a traditional batch-processing system, a user generally expects to interact continuously with a running job to control each processing step.
+   True
+   False
+
+12. A company has 500 independent jobs. Each takes 2 minutes. Assume a single processor, no overhead and strictly sequential execution. What is the total execution time?
+   A. 1,000 minutes
+   B. 250 minutes
+   C. 500 minutes
+   D. 2,000 minutes
+
+13. A company requires a computer system to process a temperature-control task. If a safety threshold is crossed, the system must respond within a specified deadline. Which operating-system category is most relevant?
+   A. Real-time operating system
+   B. Batch operating system
+   C. Traditional single-user batch system
+   D. General-purpose file-management utility
+
+14. A company is designing an automated nightly data-processing pipeline. Which engineering decisions are useful when implementing a reliable batch workload?
+   A. Maintain job status and execution logs.
+   B. Make outputs identifiable and validate processing results.
+   C. Assume every job succeeds because execution is automatic.
+   D. Design retry and failure-handling policies.
+
+15. A technical interviewer asks: 'A batch system executes jobs automatically. Does that mean it always executes every job one after another on a single CPU?' Which response is most technically defensible?
+   A. Yes, batch processing universally requires one CPU and strict sequential execution.
+   B. No, because a batch system must always allow interactive execution.
+   C. No, batch describes how jobs are collected and processed; execution order and concurrency depend on system design.
+   D. Yes, because parallel processing is only possible in real-time systems.
+
+   
+
+  [ Nice work — you got 13 out of 15 correct.]//
+
