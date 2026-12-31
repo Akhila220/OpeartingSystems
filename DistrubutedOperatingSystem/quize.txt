@@ -1,0 +1,121 @@
+Operating Systems – Comprehensive GATE & FAANG Examination
+
+1. A batch operating system collects several jobs and executes them without requiring interaction from the user during execution. A job finishes, and the next job begins automatically. Which feature is primarily demonstrated?
+   A. Time quantum allocation
+   B. Parallel instruction execution
+   C. Automatic job sequencing
+   D. Interactive execution
+
+2. A system has one CPU. Process P1 starts an I/O operation and becomes blocked. The operating system dispatches P2, which uses the CPU. What is the main objective achieved?
+   A. Eliminating context switches
+   B. Preventing all I/O waiting
+   C. Executing both processes simultaneously on the CPU
+   D. Increasing CPU utilisation
+
+3. Three CPU-bound processes are ready on a single-core system. The OS uses preemptive time-sharing with a time quantum of 10 ms. What does the time quantum primarily control?
+   A. Maximum continuous CPU allocation before preemption
+   B. Maximum number of processes in memory
+   C. Maximum duration of a process before it must terminate
+   D. Duration of every I/O operation
+
+4. A computer has four CPU cores. Four independent CPU-bound threads are runnable, and there are no other workload restrictions. How many of these threads can execute simultaneously on separate cores?
+   A. Exactly one
+   B. At most two
+   C. All threads plus any number of extra threads
+   D. At most four
+
+5. A Java program creates 100 threads on a machine with four CPU cores. All 100 threads are CPU-bound and runnable. Ignoring simultaneous multithreading, which statement is correct?
+   A. Only one thread can ever execute
+   B. At most four threads execute simultaneously
+   C. The JVM must execute exactly 25 threads on each core
+   D. All 100 threads execute simultaneously
+
+6. A process is waiting for data from a disk. The disk completes the I/O operation and signals the CPU. What normally happens next?
+   A. The process terminates automatically
+   B. The process moves directly to the new state
+   C. The process immediately executes regardless of other running processes
+   D. The process moves from blocked to ready state
+
+7. Two threads access a shared bank balance. Both read 1000, one adds 200 and the other subtracts 100, and both write their results without synchronisation. The final value may be 900 or 1200. What is the underlying problem?
+   A. Paging
+   B. Race condition
+   C. Starvation
+   D. Thrashing
+
+8. A process holds resource R1 and waits for R2. Another process holds R2 and waits for R1. Both resources have one instance. Which condition is directly demonstrated?
+   A. Context switching
+   B. Preemption
+   C. Circular wait
+   D. Paging
+
+9. A system uses demand paging. A process accesses a valid virtual-memory page that is not currently in physical memory. What does the OS normally do?
+   A. Terminate the process immediately
+   B. Handle a page fault and arrange to load the page
+   C. Restart the entire computer
+   D. Disable virtual memory permanently
+
+10. A system has several independent computers connected through a network. Each computer has its own local memory, and they exchange data through network messages. Which communication model best describes this arrangement?
+   A. Message-passing communication
+   B. Register-based communication
+   C. Shared-memory communication
+   D. Cache-only communication
+
+11. A server uses Java ServerSocket and calls accept(). No client has connected yet. What normally happens?
+   A. The call blocks until a connection arrives or an error occurs
+   B. The server terminates
+   C. The server continuously sends empty messages
+   D. The server creates a connection to itself
+
+12. A distributed payment service receives a payment request, processes it successfully, but its response is lost due to a network failure. The client retries the request. Which design most directly prevents an unintended duplicate payment?
+   A. Create a new thread for every retry
+   B. Disable all network timeouts
+   C. Increase the client's socket buffer
+   D. Use an idempotency key for the operation
+
+13. In a distributed system, node A sends a message to node B. Node B receives it. Later, node B performs another local event. Under Lamport logical clocks, if A's send timestamp is 8 and B's local clock before receiving is 5, what timestamp must B assign to the receive event?
+   A. 8
+   B. 6
+   C. 13
+   D. 9
+
+14. A distributed application has three replicas. A write is accepted by one replica and propagated asynchronously to the others. A client immediately reads from a different replica and sees the old value. Which consistency model can permit this behaviour?
+   A. Single-process memory consistency
+   B. Eventual consistency
+   C. Strict serial execution of every read and write
+   D. Guaranteed read-your-writes consistency
+
+15. During a network partition, a distributed database must choose between rejecting some requests to preserve strong consistency and accepting requests that may return stale data. Which concept explains this trade-off?
+   A. Banker's algorithm
+   B. Belady's anomaly
+   C. Round Robin scheduling
+   D. CAP theorem
+
+16. A process spends most of its time waiting for disk or network I/O, with relatively short CPU bursts. How is this process generally classified?
+   A. CPU-bound process
+   B. Kernel-only process
+   C. Deadlocked process
+   D. I/O-bound process
+
+17. A scheduler gives every ready process a fixed time slice in cyclic order. A process that does not finish during its slice is placed at the end of the ready queue. Which scheduling algorithm is being used?
+   A. Shortest Job First
+   B. Round Robin
+   C. First Come First Served
+   D. Priority scheduling
+
+18. A computer's operating system allows several users to access the same server concurrently. Each user starts independent applications, and the system allocates CPU time among their processes. Which operating-system capability is most directly involved?
+   A. Single-task execution
+   B. Multi-user time-sharing
+   C. Single-user batch processing
+   D. Offline processing
+
+19. A system has four independent machines, each with its own operating system. A user must explicitly connect to a particular machine to access its files. Which model does this most closely resemble?
+   A. A network operating system environment
+   B. A single-core batch operating system
+   C. A single shared-memory multiprocessor
+   D. A fully transparent distributed operating system
+
+20. A system administrator wants to add more machines to handle increasing application traffic. Existing machines remain operational while new machines are added. Which scaling approach is being used?
+   A. Horizontal scaling
+   B. Temporal scaling
+   C. Vertical scaling
+   D. Sequential scaling
