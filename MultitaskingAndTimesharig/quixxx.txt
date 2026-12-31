@@ -1,0 +1,57 @@
+OS Examination 04 — Multitasking and Time-Sharing
+
+1. A single-core computer runs a browser, music player and code editor. Each application gets CPU time in short intervals, and the OS switches between them. Which mechanism primarily makes this multitasking possible?
+   A. Sequential completion of every application
+   B. Permanent CPU allocation to each application
+   C. CPU time slicing and scheduling
+   D. Simultaneous instruction execution by all applications
+
+2. A time-sharing system uses a 5 ms time quantum. Process P1 still has CPU work remaining when its quantum expires. No I/O request or completion occurs. What is its normal next state?
+   A. Ready
+   B. New
+   C. Terminated
+   D. Waiting
+
+3. A university provides interactive access to a central computer for many students through separate terminals. Which characteristics are consistent with a time-sharing system?
+   A. CPU time is shared among competing processes
+   B. The system aims to provide responsive interactive service
+   C. Every user requires a physically separate CPU
+   D. Each user must wait for all other users to finish
+
+4. A process receives the CPU, but the OS must regain control even if the process executes an infinite loop and never voluntarily yields. Which hardware mechanism is particularly important for this purpose?
+   A. Memory cache
+   B. File allocation table
+   C. Disk controller
+   D. Hardware timer interrupt
+
+5. Three processes arrive at time 0. Their CPU bursts are P1 = 8 ms, P2 = 4 ms and P3 = 6 ms. Round Robin uses a 2 ms quantum, with queue order P1, P2, P3. Ignore switching overhead. What is P2's completion time?
+   A. 10 ms
+   B. 6 ms
+   C. 14 ms
+   D. 12 ms
+
+6. On a single-core system, multitasking can allow multiple CPU-bound processes to make progress through interleaved execution without executing their instructions simultaneously.
+   True
+   False
+
+7. A developer observes that a desktop computer becomes less responsive when hundreds of CPU-intensive processes are runnable. Which factors can contribute to this behaviour?
+   A. Longer ready-queue waiting times under heavy load
+   B. Every process automatically receives a dedicated CPU core
+   C. Increased scheduling and context-switch overhead
+   D. Competition for limited CPU execution time
+
+8. A process arrives at time 3 ms and receives its first CPU service at time 11 ms. It completes at time 25 ms. Its total CPU burst is 10 ms. What are its response time and turnaround time respectively?
+   A. 11 ms and 25 ms
+   B. 8 ms and 15 ms
+   C. 3 ms and 22 ms
+   D. 8 ms and 22 ms
+
+9. Time-sharing and multiprogramming are mutually exclusive operating-system approaches, so a system designed for time-sharing cannot use multiprogramming.
+   True
+   False
+
+10. A process uses 3 ms of CPU time and then requests a blocking network read that takes 12 ms. Another process is ready and can execute throughout the network wait. Ignoring switching overhead, how much CPU idle time is caused by the network wait?
+   A. 0 ms
+   B. 15 ms
+   C. 3 ms
+   D. 12 ms
