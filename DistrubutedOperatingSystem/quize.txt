@@ -119,3 +119,529 @@ Operating Systems – Comprehensive GATE & FAANG Examination
    B. Temporal scaling
    C. Vertical scaling
    D. Sequential scaling
+
+
+========================================================
+       OPERATING SYSTEMS – EXAMINATION
+              QUESTIONS 21–50
+========================================================
+
+SECTION 1: PROCESS MANAGEMENT & CPU SCHEDULING
+--------------------------------------------------------
+
+Q21. A web server receives 100 client requests. Each request
+creates a separate thread. The machine has 4 CPU cores.
+
+All threads are CPU-bound and runnable.
+
+Which statement is CORRECT?
+
+A. All 100 threads execute simultaneously because they are
+   independent threads.
+
+B. At most 4 ordinary threads can execute simultaneously
+   on the 4 cores.
+
+C. Only one thread can execute because all threads belong
+   to the same process.
+
+D. The OS automatically converts all 100 threads into
+   independent processes.
+
+
+Q22. A process is executing a CPU-intensive task. Suddenly,
+a higher-priority process becomes ready.
+
+The OS uses preemptive priority scheduling.
+
+What can happen?
+
+A. The currently running process must finish before the
+   higher-priority process executes.
+
+B. The current process can be interrupted and moved to
+   the ready state.
+
+C. Both processes must execute simultaneously on the same
+   CPU core.
+
+D. The higher-priority process must wait until the current
+   process terminates.
+
+
+Q23. Consider the following processes:
+
+Process     Arrival Time     Burst Time
+P1          0 ms             8 ms
+P2          1 ms             4 ms
+P3          2 ms             2 ms
+
+The CPU uses non-preemptive Shortest Job First scheduling.
+
+Which process executes immediately after P1 finishes?
+
+A. P1
+
+B. P2
+
+C. P3
+
+D. Both P2 and P3 simultaneously
+
+
+Q24. A process creates three threads. All threads share the
+same process address space, but each thread has its own
+stack and register context.
+
+Which statement is CORRECT?
+
+A. Every thread has a completely separate heap.
+
+B. Threads share code and data but maintain individual
+   execution contexts.
+
+C. Threads cannot communicate with each other.
+
+D. Creating a thread always requires creating a new process.
+
+
+Q25. A CPU scheduler uses Round Robin with a time quantum
+of 5 ms. A process requires 13 ms of CPU execution and
+does not perform I/O.
+
+Ignoring context-switch overhead, how many CPU time slices
+will this process require?
+
+A. 1
+
+B. 2
+
+C. 3
+
+D. 5
+
+
+SECTION 2: SYNCHRONISATION & DEADLOCKS
+--------------------------------------------------------
+
+Q26. An online ticket-booking application has only one
+remaining seat. Two users simultaneously attempt to book it.
+
+Both requests read the available seat count as 1 before
+either request updates the database.
+
+What is the primary problem?
+
+A. Race condition
+
+B. Starvation
+
+C. Paging
+
+D. Thrashing
+
+
+Q27. A Java application uses synchronized methods to
+protect a shared bank account.
+
+Two threads attempt to withdraw money simultaneously.
+
+What does synchronized primarily guarantee when both
+threads use the same object's monitor?
+
+A. Both threads execute the critical section simultaneously.
+
+B. Only one thread at a time can hold that monitor and
+   execute the protected section.
+
+C. The operating system permanently assigns one CPU core
+   to each thread.
+
+D. The method executes without any context switches.
+
+
+Q28. A system has four necessary conditions for deadlock.
+An engineer removes the hold-and-wait condition by requiring
+a process to request all required resources before execution.
+
+What is the expected result?
+
+A. Deadlock becomes impossible under that resource policy.
+
+B. Starvation becomes impossible in every situation.
+
+C. CPU utilisation always becomes 100%.
+
+D. Context switching is completely eliminated.
+
+
+Q29. Three processes are waiting for resources:
+
+P1 holds R1 and requests R2.
+P2 holds R2 and requests R3.
+P3 holds R3 and requests R1.
+
+Assume each resource has one instance.
+
+What does the wait-for graph indicate?
+
+A. A cycle exists, indicating deadlock.
+
+B. No deadlock is possible because there are three processes.
+
+C. Only P1 can be deadlocked.
+
+D. The system is necessarily in a safe state.
+
+
+Q30. A multithreaded application has two locks, L1 and L2.
+
+Thread T1 acquires L1 and then requests L2.
+Thread T2 acquires L2 and then requests L1.
+
+Both threads wait indefinitely.
+
+Which design change directly addresses the underlying
+problem?
+
+A. Increase the CPU clock frequency.
+
+B. Ensure all threads acquire locks in a consistent global
+   order.
+
+C. Increase the number of application threads.
+
+D. Reduce the size of the process stack.
+
+
+SECTION 3: MEMORY MANAGEMENT
+--------------------------------------------------------
+
+Q31. A program accesses a virtual address that is valid
+but whose corresponding page is not currently present in
+RAM.
+
+What happens?
+
+A. The process necessarily terminates.
+
+B. A page fault occurs and the OS handles the missing page.
+
+C. The CPU permanently disables virtual memory.
+
+D. The page is automatically found in the CPU registers.
+
+
+Q32. A system uses demand paging. Due to insufficient
+physical memory, pages are frequently moved between RAM
+and disk.
+
+The CPU spends more time handling page faults than
+executing useful instructions.
+
+What is this condition called?
+
+A. Starvation
+
+B. Thrashing
+
+C. Deadlock
+
+D. Fragmentation
+
+
+Q33. A process requires 10 KB of memory. The OS allocates
+a fixed partition of 16 KB.
+
+The remaining 6 KB inside the allocated partition cannot
+be used by another process.
+
+Which type of fragmentation is demonstrated?
+
+A. External fragmentation
+
+B. Internal fragmentation
+
+C. Logical fragmentation
+
+D. Page-table fragmentation
+
+
+Q34. A memory-management system uses paging.
+
+A process's virtual address space is divided into pages,
+while physical memory is divided into frames.
+
+Which statement is CORRECT?
+
+A. A page must always occupy multiple frames.
+
+B. Pages and frames have the same fixed size in a
+   conventional paging system.
+
+C. Every process must have an identical virtual address.
+
+D. Paging eliminates all memory-access overhead.
+
+
+Q35. A system uses a Translation Lookaside Buffer (TLB).
+
+Why is the TLB used?
+
+A. To store the entire contents of secondary storage.
+
+B. To cache recently used virtual-to-physical address
+   translations.
+
+C. To replace the CPU cache permanently.
+
+D. To store process execution instructions.
+
+
+SECTION 4: DISTRIBUTED OPERATING SYSTEMS
+--------------------------------------------------------
+
+Q36. A distributed application stores data across multiple
+servers. One server crashes, but another replica can
+continue serving requests.
+
+Which concept is demonstrated?
+
+A. Fault tolerance
+
+B. Internal fragmentation
+
+C. CPU scheduling
+
+D. Process starvation
+
+
+Q37. A distributed file system allows a user to access a
+file without knowing which physical server stores it.
+
+Which transparency property is demonstrated?
+
+A. Replication transparency
+
+B. Location transparency
+
+C. Failure transparency
+
+D. Concurrency transparency
+
+
+Q38. A distributed service moves an executing process from
+one machine to another while the process continues running.
+
+Which concept is most closely related?
+
+A. Process migration
+
+B. CPU fragmentation
+
+C. Batch processing
+
+D. Demand paging
+
+
+Q39. A distributed system uses asynchronous replication.
+A primary server commits a write, but a replica has not
+yet received the update.
+
+A user reads from that replica and receives an older value.
+
+Which statement is CORRECT?
+
+A. This behaviour can occur under eventual consistency.
+
+B. This behaviour proves that the entire distributed
+   system has failed.
+
+C. Asynchronous replication guarantees that every replica
+   is updated instantly.
+
+D. Replication always prevents stale reads.
+
+
+Q40. A distributed system has five independent nodes.
+Each node has 4 CPU cores.
+
+Assuming all cores are available and ignoring SMT, what
+is the maximum number of ordinary CPU-bound threads that
+can execute simultaneously?
+
+A. 4
+
+B. 5
+
+C. 9
+
+D. 20
+
+
+SECTION 5: REAL-WORLD APPLICATIONS & ADVANCED CONCEPTS
+--------------------------------------------------------
+
+Q41. A cloud-based application receives thousands of
+requests. The server uses a fixed thread pool containing
+8 worker threads.
+
+If 100 tasks arrive simultaneously, which statement is
+most accurate?
+
+A. All 100 tasks must execute simultaneously.
+
+B. At most 8 tasks can be handled by those worker threads
+   at the same instant; additional tasks may wait in a queue.
+
+C. The OS creates exactly 100 CPU cores.
+
+D. The remaining 92 tasks are automatically terminated.
+
+
+Q42. A system administrator observes that a process is
+using a large amount of CPU time while performing very
+little disk or network I/O.
+
+Which classification is most appropriate?
+
+A. I/O-bound process
+
+B. CPU-bound process
+
+C. Blocked process
+
+D. Terminated process
+
+
+Q43. A Java server uses:
+
+ExecutorService executor =
+    Executors.newFixedThreadPool(4);
+
+It submits 20 independent tasks.
+
+Which statement is CORRECT?
+
+A. All 20 tasks execute simultaneously.
+
+B. Exactly four tasks execute simultaneously throughout
+   the entire program, even if some finish early.
+
+C. The pool has at most four worker threads; queued tasks
+   can run when workers become available.
+
+D. Every submitted task becomes a separate operating system.
+
+
+Q44. A distributed application uses RPC to call a service
+running on another machine.
+
+The client sends a request, but the response never arrives.
+
+What is the major difficulty?
+
+A. The client can always know that the server never
+   executed the request.
+
+B. The client may not know whether the server executed
+   the operation before the response was lost.
+
+C. RPC eliminates all network failures.
+
+D. RPC guarantees exactly-once execution automatically.
+
+
+Q45. A computer has a single CPU core. Process P1 starts
+a disk-read operation and waits for completion. Meanwhile,
+P2 starts executing.
+
+Which statement best explains the situation?
+
+A. P1 and P2 are executing CPU instructions simultaneously.
+
+B. P1 is blocked waiting for I/O, while P2 uses the CPU.
+
+C. P1 is terminated when P2 starts executing.
+
+D. The disk operation must stop while P2 executes.
+
+
+Q46. A real-time monitoring system must respond to
+critical events within strict deadlines.
+
+Which operating-system property is most important?
+
+A. Predictable response time and deadline-aware scheduling.
+
+B. Maximum average throughput regardless of deadlines.
+
+C. Executing all jobs in alphabetical order.
+
+D. Minimising memory usage at the cost of missing deadlines.
+
+
+Q47. A distributed application uses Lamport logical clocks.
+
+Node A sends a message with timestamp 12.
+Node B currently has logical clock 15 and receives the
+message.
+
+What should Node B's clock become at the receive event?
+
+A. 12
+
+B. 13
+
+C. 15
+
+D. 16
+
+
+Q48. A company runs a large-scale application using
+multiple machines. Each machine runs its own operating
+system, and a central orchestration platform schedules
+containers across them.
+
+Which statement is CORRECT?
+
+A. The orchestration platform is necessarily a distributed
+   operating system.
+
+B. Container orchestration and distributed operating
+   systems are related concepts, but they are not identical.
+
+C. Every container must run on a separate physical machine.
+
+D. The machines must share one physical RAM.
+
+
+Q49. A system uses multiprogramming but has only one CPU
+core. Process P1 is waiting for I/O while P2 executes.
+
+Which statement is CORRECT?
+
+A. Multiprogramming requires multiple CPU cores.
+
+B. Multiprogramming can improve CPU utilisation even on
+   a single-core system.
+
+C. Both processes must execute instructions simultaneously.
+
+D. P1 must terminate before P2 can execute.
+
+
+Q50. A banking application is designed as a distributed
+system. It must handle server crashes, duplicate requests,
+concurrent transactions and replica failures.
+
+Which combination is the most appropriate overall design?
+
+A. Use only multithreading and ignore network failures.
+
+B. Use replication, durable transaction records,
+   idempotency, concurrency control and recovery mechanisms.
+
+C. Store every transaction only in volatile memory.
+
+D. Disable synchronisation to maximise request throughput.
