@@ -1,0 +1,175 @@
+OS Examination — Multiprocessing (Round 1 of 2)
+
+1. A computer has 8 CPU cores and 40 runnable CPU-bound processes. Assuming one execution context per core at an instant, which statement is accurate?
+   A. All 40 processes execute simultaneously
+   B. Only 8 processes can be created
+   C. All processes must execute sequentially on one core
+   D. At most 8 processes execute simultaneously
+
+2. A video-rendering application divides independent frames among four CPU cores. Each core renders a different group of frames at the same time. Which property is directly demonstrated?
+   A. Multiprogramming without parallelism
+   B. Time-sharing on a single processor
+   C. Sequential execution with context switching
+   D. Parallel execution through multiprocessing
+
+3. A general-purpose server uses a symmetric multiprocessing architecture. Which characteristics are consistent with a traditional SMP design? Select every correct answer.
+   A. Every processor must execute an entirely separate operating system
+   B. The operating system can schedule work across processors
+   C. Processors share access to main memory
+   D. Processors have generally equal responsibilities
+
+4. An embedded controller assigns one processor to system coordination and another dedicated processor to a specialised signal-processing task. Which multiprocessing organisation best matches this design?
+   A. Symmetric multiprocessing
+   B. Asymmetric multiprocessing
+   C. Single-core time-sharing
+   D. Sequential batch processing
+
+5. A single-core processor can provide concurrency through interleaving, but it cannot execute two independent instructions simultaneously on that one core under the ordinary single-execution-context model.
+   True
+   False
+
+6. A machine contains two physical CPU sockets. Each socket contains six cores. Ignoring simultaneous multithreading, how many independent core execution contexts can execute at one instant?
+   A. 12
+   B. 2
+   C. 6
+   D. 8
+
+7. Two CPU cores execute two processes that both update a shared in-memory counter using a non-atomic read-modify-write operation. Which problems or mechanisms are relevant? Select every correct answer.
+   A. Atomic operations can help coordinate counter updates
+   B. A mutex can protect the critical section
+   C. A race condition can cause lost updates
+   D. Separate CPU cores automatically make the update atomic
+
+8. A process has four worker threads. The OS schedules two of these threads on two different CPU cores at the same time. What is the most accurate description?
+   A. The threads must use separate address spaces
+   B. The process has become four separate processes
+   C. The system is necessarily using asymmetric multiprocessing
+   D. The threads are executing in parallel within one process
+
+9. A system has four CPU cores. Four independent CPU-bound processes are ready, and the scheduler places one on each core. Ignoring overhead, what is the maximum number of these processes that can make CPU execution progress simultaneously?
+   A. 2
+   B. 4
+   C. 8
+   D. 1
+
+10. Increasing the number of CPU cores always reduces the execution time of every application by the same proportion.
+   True
+   False
+
+11. A parallel application has 80% of its work parallelisable and 20% strictly sequential. With four processors and ideal scheduling and no other overhead, what is its theoretical speedup according to Amdahl's law?
+   A. 4.0
+   B. 5.0
+   C. 2.5
+   D. 3.2
+
+12. A server has eight cores and eight CPU-bound tasks of equal length. Assume perfect parallelisation, no overhead and no dependencies. If one core completes all eight tasks in 80 seconds, how long should eight cores take?
+   A. 80 seconds
+   B. 40 seconds
+   C. 20 seconds
+   D. 10 seconds
+
+13. A multicore server has one overloaded core while another core is mostly idle. The OS migrates a runnable task to the idle core. Which scheduling-related goal is being pursued?
+   A. Load balancing
+   B. Memory compaction
+   C. Deadlock prevention
+   D. Batch admission control
+
+14. A parallel program runs slower on a 16-core system than on an 8-core system. Which factors could explain this result? Select every correct answer.
+   A. The application contains a serial bottleneck
+   B. Having more cores guarantees a faster result
+   C. Increased synchronisation and coordination overhead
+   D. Memory bandwidth contention
+
+15. A process is executing on Core 1. The OS saves its execution state and later resumes it on Core 3. What is the most accurate interpretation?
+   A. The process has become a kernel thread
+   B. The process has necessarily been terminated and recreated
+   C. The process has migrated between CPU cores
+   D. The process has changed its address space
+
+16. Two CPU-bound processes each need 12 ms of CPU execution. They arrive together on a two-core system, and each is assigned to a separate core. Ignoring overhead and other delays, when do both finish?
+   A. 18 ms
+   B. 12 ms
+   C. 24 ms
+   D. 6 ms
+
+17. A program creates 100 worker threads on a machine with four CPU cores. All threads are CPU-bound and runnable. Which statement is most accurate?
+   A. Only four threads can ever exist
+   B. All threads must belong to separate processes
+   C. All 100 threads execute simultaneously
+   D. The OS can schedule threads across the four cores over time
+
+18. A CPU has multiple cores, and each core has a private L1 cache. Two cores repeatedly access the same shared memory location. Which issue can arise even if the program uses correct locking?
+   A. The OS must disable all CPU caches
+   B. The shared memory location becomes a separate process
+   C. Cache-coherence traffic can add performance overhead
+   D. The system must become an asymmetric multiprocessor
+
+19. A cloud application receives independent customer requests. The server uses several CPU cores and distributes requests among worker processes. Which statement best explains why this architecture can improve throughput?
+   A. Parallel execution removes all memory and I/O bottlenecks
+   B. Independent requests can be processed in parallel on separate cores
+   C. Every request must share one sequential execution path
+   D. The number of customer requests becomes equal to the number of cores
+
+20. A process contains two threads that access a shared variable. The threads execute on separate cores. One thread writes the variable while the other reads it without synchronisation. Which statement is most accurate?
+   A. Separate cores prevent the threads from accessing the same variable
+   B. The shared variable is automatically protected because both threads belong to one process
+   C. The OS guarantees the reader always sees the newest value
+   D. The situation can involve a data race
+
+   OS Examination — Multiprocessing (Round 2 of 2)
+
+1. A system has 4 CPU cores and 10 runnable CPU-bound processes. Each core can execute one process at a time. Every process requires 20 ms of CPU time. Ignoring overhead, what is the minimum total elapsed time required to complete all processes?
+   A. 60 ms
+   B. 20 ms
+   C. 40 ms
+   D. 200 ms
+
+2. A multicore operating system uses CPU affinity. Which statements about CPU affinity are accurate? Select every correct answer.
+   A. It can improve cache locality in some workloads
+   B. It can restrict a process or thread to selected CPU cores
+   C. It necessarily creates a separate process for every core
+   D. It guarantees that the selected core is never busy
+
+3. A parallel application has a speedup of 4 when running on 8 processors. Its parallel efficiency is defined as speedup divided by processor count. What is its efficiency?
+   A. 75%
+   B. 25%
+   C. 50%
+   D. 100%
+
+4. In a shared-memory multiprocessing system, two processors accessing the same shared variable automatically guarantee a consistent and correctly ordered view of every update, even without cache-coherence mechanisms or synchronisation.
+   True
+   False
+
+5. A multicore system has two processes. P1 is running on Core 1 and P2 is running on Core 2. Both require an exclusive lock protecting a shared database record. P1 obtains the lock first. What happens when P2 tries to acquire the same lock?
+   A. Both processes enter the critical section simultaneously
+   B. P2 must wait until the lock becomes available
+   C. P2 automatically receives a separate copy of the database record
+   D. P1 is immediately terminated
+
+6. A software company is designing a parallel application for a multicore machine. Which design practices can help achieve safe and efficient multiprocessing? Select every correct answer.
+   A. Create unlimited worker threads regardless of core count
+   B. Protect shared mutable data appropriately
+   C. Measure bottlenecks and coordination overhead
+   D. Divide independent work into separate tasks
+
+7. A system has 4 CPU cores. A workload consists of 25% serial execution and 75% perfectly parallelisable execution. According to Amdahl's law, what is the maximum theoretical speedup using four cores?
+   A. 4.0
+   B. 2.0
+   C. 3.0
+   D. 2.286 approximately
+
+8. A server uses multiple CPU cores. A process frequently migrates between cores and experiences slower execution because its useful cached data is not available in the destination core's private cache. Which concept best explains this performance issue?
+   A. Process starvation
+   B. Cache locality loss
+   C. External fragmentation
+   D. Deadlock avoidance
+
+9. A multiprocessing system with four CPU cores can execute four independent CPU-bound processes simultaneously, even if those processes belong to different users, provided they are runnable and scheduled on separate cores.
+   True
+   False
+
+10. A scientific application runs on a 16-core system. Performance improves when moving from 4 to 8 cores but barely improves when moving from 8 to 16 cores. The application spends substantial time waiting for data from main memory. Which explanation is most plausible?
+   A. Parallelism always decreases when the core count increases
+   B. Memory bandwidth is limiting further parallel speedup
+   C. Sixteen cores can never execute more than eight processes
+   D. The operating system has disabled multiprocessing
